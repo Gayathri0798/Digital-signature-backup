@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
+xmlns:tns="http://127.0.0.1:8400/soap/Signature" 
+xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" 
+xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+name="Signature" 
+targetNamespace="http://127.0.0.1:8400/soap/Signature">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://127.0.0.1:8400/soap/Signature">
+      <xsd:element name="DigitalSignature">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="pdf_name" type="xsd:string" />
+            <xsd:element name="signature_type" type="xsd:string"></xsd:element>
+            <xsd:element name="signature_name" type="xsd:string"></xsd:element>
+			<xsd:element name="signature_password" type="xsd:string"></xsd:element>    
+            <xsd:element name="key_name" type="xsd:string"></xsd:element>    
+            <xsd:element name="signature_page_option" type="xsd:string"></xsd:element>
+			<xsd:element name="custom_page_no" type="xsd:string"></xsd:element>            
+			<xsd:element name="x_coordinate" type="xsd:string"></xsd:element>
+            <xsd:element name="y_coordinate" type="xsd:string"></xsd:element>
+            <xsd:element name="background_logo" type="xsd:string"></xsd:element>
+			<xsd:element name="pdf_base64" type="xsd:string"></xsd:element>
+			<xsd:element name="pdf_page_count" type="xsd:string"></xsd:element>
+			<xsd:element name="extra_note" type="xsd:string"></xsd:element>
+
+            <!-- Edit Pdf metadata -->
+            <xsd:element name="doc_title" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_subject" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_author" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_producer" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_creator" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_keywords" type="xsd:string"></xsd:element>
+
+            <!-- Edit Sinature Metadata -->
+            <xsd:element name="reason" type="xsd:string"></xsd:element>
+            <xsd:element name="location" type="xsd:string"></xsd:element>
+            <xsd:element name="contact" type="xsd:string"></xsd:element>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="DigitalSignatureResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+             <xsd:element name="status" type="xsd:string"></xsd:element>
+			 <xsd:element name="description" type="xsd:string"></xsd:element>
+			 <xsd:element name="pdf_base64_signed" type="xsd:string"></xsd:element>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+
+      <xsd:complexType name="DigitalSignatureRequestType">
+        <xsd:sequence>
+            <xsd:element name="pdf_name" type="xsd:string"></xsd:element>            
+            <xsd:element name="signature_type" type="xsd:string"></xsd:element>
+            <xsd:element name="signature_name" type="xsd:string"></xsd:element>
+			<xsd:element name="signature_password" type="xsd:string"></xsd:element>    
+            <xsd:element name="key_name" type="xsd:string"></xsd:element>    
+            <xsd:element name="signature_page_option" type="xsd:string"></xsd:element>			
+            <xsd:element name="custom_page_no" type="xsd:string"></xsd:element>			
+			<xsd:element name="x_coordinate" type="xsd:string"></xsd:element>			
+            <xsd:element name="y_coordinate" type="xsd:string"></xsd:element>
+            <xsd:element name="background_logo" type="xsd:string"></xsd:element>
+			<xsd:element name="pdf_base64" type="xsd:string"></xsd:element>
+			<xsd:element name="pdf_page_count" type="xsd:string"></xsd:element>			
+			<xsd:element name="extra_note" type="xsd:string"></xsd:element>			
+
+            <!-- Edit Pdf metadata -->
+            <xsd:element name="doc_title" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_subject" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_author" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_producer" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_creator" type="xsd:string"></xsd:element>
+            <xsd:element name="doc_keywords" type="xsd:string"></xsd:element>
+
+            <!-- Edit Sinature Metadata -->
+            <xsd:element name="reason" type="xsd:string"></xsd:element>
+            <xsd:element name="location" type="xsd:string"></xsd:element>
+            <xsd:element name="contact" type="xsd:string"></xsd:element>
+        </xsd:sequence>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="DigitalSignatureRequest">
+    <wsdl:part element="tns:DigitalSignature" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="DigitalSignatureResponse">
+    <wsdl:part element="tns:DigitalSignatureResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:portType name="Signature">
+    <wsdl:operation name="DigitalSignature">
+      <wsdl:input message="tns:DigitalSignatureRequest"/>
+      <wsdl:output message="tns:DigitalSignatureResponse"/>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="SignatureSOAP" type="tns:Signature">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="DigitalSignature">
+      <soap:operation soapAction="http://127.0.0.1:8400/soap/Signature/NewOperation"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Signature">
+    <wsdl:port binding="tns:SignatureSOAP" name="CalculatorSOAP">
+      <soap:address location="http://127.0.0.1:8400/soap/server.php"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

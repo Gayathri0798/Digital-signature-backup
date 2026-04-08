@@ -1,0 +1,70 @@
+
+body.bgLogin, .bgLogin {
+    /* background-image: url('/images/bg.jpg'); */
+    background-color: #DCF2F5 !important;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 0;
+}
+		
+#containerLogo 
+{	  
+  position: relative;
+  float:right;
+  margin-right:70px;
+  
+}
+
+#infoi {
+  position: absolute;
+  top: -1px;
+  left: 0;
+   
+}
+#infoi {
+  z-index: 10;
+}
+
+h2
+{	
+	color:#1747aa;
+}
+
+.panel-heading
+{
+	background-color:#4F2366 !important;
+	color:#FFFFFF !important;
+}
+
+.panel-body
+{
+	background-color:#57CAE9;	
+}
+
+.panel-link
+{
+	color:#4F2366;
+	float:right;
+	margin-top:10px;
+}
+
+.btn-primary
+{
+	background-color:#4F2366;
+	color:#fff;
+}
+.btn-primary:hover
+{
+	background-color:#693D80;
+	color:#fff;
+}

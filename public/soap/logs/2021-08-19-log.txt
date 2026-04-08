@@ -1,0 +1,168 @@
+Thursday 19th 2021f August 2021 12:17:45 PM - 127.0.0.1
+DigitalSignature
+Array
+(
+    [0] => stdClass Object
+        (
+            [pdf_name] => ZRDG_0016010244.pdf
+            [signature_type] => pfx
+            [signature_name] => EMudRa 1.pfx 
+            [signature_password] => emudhra
+            [key_name] => 
+            [signature_page_option] => AUTO
+            [custom_page_no] => 3/5
+            [x_coordinate] => 300
+            [y_coordinate] => -300
+            [background_logo] => Yes
+            [doc_title] => Test Title
+            [doc_subject] => 
+            [doc_author] => 
+            [doc_producer] => 
+            [doc_creator] => 
+            [doc_keywords] => 
+            [reason] => Signed by Mr. XYZ 
+            [location] => Mumbai
+            [contact] => ?
+        )
+
+)
+Thursday 19th 2021f August 2021 12:22:15 PM - 127.0.0.1
+DigitalSignature
+Array
+(
+    [0] => stdClass Object
+        (
+            [pdf_name] => ZRDG_0016010244.pdf
+            [signature_type] => pfx
+            [signature_name] => EMudRa 1.pfx 
+            [signature_password] => emudhra
+            [key_name] => 
+            [signature_page_option] => AUTO
+            [custom_page_no] => 3/5
+            [x_coordinate] => 300
+            [y_coordinate] => -300
+            [background_logo] => Yes
+            [doc_title] => Test Title
+            [doc_subject] => 
+            [doc_author] => 
+            [doc_producer] => 
+            [doc_creator] => 
+            [doc_keywords] => 
+            [reason] => Signed by Mr. XYZ 
+            [location] => Mumbai
+            [contact] => ?
+        )
+
+)
+Thursday 19th 2021f August 2021 12:22:30 PM - 127.0.0.1
+DigitalSignature
+Array
+(
+    [0] => stdClass Object
+        (
+            [pdf_name] => ZRDG_0016010244.pdf
+            [signature_type] => pfx
+            [signature_name] => EMudRa 1.pfx 
+            [signature_password] => emudhra
+            [key_name] => 
+            [signature_page_option] => AUTO
+            [custom_page_no] => 3/5
+            [x_coordinate] => 300
+            [y_coordinate] => -300
+            [background_logo] => Yes
+            [doc_title] => Test Title
+            [doc_subject] => 
+            [doc_author] => 
+            [doc_producer] => 
+            [doc_creator] => 
+            [doc_keywords] => 
+            [reason] => Signed by Mr. XYZ 
+            [location] => Mumbai
+            [contact] => ?
+        )
+
+)
+Thursday 19th 2021f August 2021 01:24:29 PM - 127.0.0.1
+DigitalSignature
+Array
+(
+    [0] => stdClass Object
+        (
+            [pdf_name] => ZRDG_0016010244.pdf
+            [signature_type] => pfx
+            [signature_name] => EMudRa 1.pfx 
+            [signature_password] => emudhra
+            [key_name] => 
+            [signature_page_option] => AUTO
+            [custom_page_no] => 3/5
+            [x_coordinate] => 300
+            [y_coordinate] => -300
+            [background_logo] => Yes
+            [doc_title] => Test Title
+            [doc_subject] => 
+            [doc_author] => 
+            [doc_producer] => 
+            [doc_creator] => 
+            [doc_keywords] => 
+            [reason] => Signed by Mr. XYZ 
+            [location] => Mumbai
+            [contact] => ?
+        )
+
+)
+Thursday 19th 2021f August 2021 01:52:34 PM - 127.0.0.1
+DigitalSignature
+Array
+(
+    [0] => stdClass Object
+        (
+            [pdf_name] => ZRDG_0016010244.pdf
+            [signature_type] => pfx
+            [signature_name] => EMudRa 1.pfx 
+            [signature_password] => emudhra
+            [key_name] => 
+            [signature_page_option] => AUTO
+            [custom_page_no] => 3/5
+            [x_coordinate] => 300
+            [y_coordinate] => -300
+            [background_logo] => Yes
+            [doc_title] => Test Title
+            [doc_subject] => 
+            [doc_author] => 
+            [doc_producer] => 
+            [doc_creator] => 
+            [doc_keywords] => 
+            [reason] => Signed by Mr. XYZ 
+            [location] => Mumbai
+            [contact] => ?
+        )
+
+)
+Thursday 19th 2021f August 2021 02:02:41 PM - 127.0.0.1
+DigitalSignature
+Array
+(
+    [0] => stdClass Object
+        (
+            [pdf_name] => ZRDG_0016010244.pdf
+            [signature_type] => pfx
+            [signature_name] => EMudRa 1.pfx 
+            [signature_password] => emudhra
+            [key_name] => 
+            [signature_page_option] => AUTO
+            [custom_page_no] => 3/5
+            [x_coordinate] => 300
+            [y_coordinate] => -300
+            [background_logo] => Yes
+            [doc_title] => Test Title
+            [doc_subject] => 
+            [doc_author] => 
+            [doc_producer] => 
+            [doc_creator] => 
+            [doc_keywords] => 
+            [reason] => Signed by Mr. XYZ 
+            [location] => Mumbai
+            [contact] => ?
+        )
+
+)

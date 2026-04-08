@@ -1,0 +1,76 @@
+<?php
+/**
+ * 
+ *
+ * 
+ * 
+ * 
+ * @subpackage Font
+ * 
+ * @version    $Id: ByteEncoding.php 1407 2020-01-28 08:56:29Z  $
+ */
+
+/**
+ * This class represents the format byte encoding (format0) subtable in a sub-setting context.
+ *
+ * See {@link https://www.microsoft.com/typography/otspec/cmap.htm#format0} for more details.
+ *
+ * @see LuxxPDF_Core_Font_TrueType_Subset_Table_CharacterToGlyphIndexMapping::setSubTable()
+ *
+ * 
+ * 
+ * 
+ * @subpackage Font
+ * 
+ */
+class LuxxPDF_Core_Font_TrueType_Subset_Table_CharacterToGlyphIndexMapping_ByteEncoding
+    extends LuxxPDF_Core_Font_TrueType_Subset_Table_CharacterToGlyphIndexMapping_SubTable
+{
+    /**
+     * @inheritdoc
+     */
+    public function getFormat()
+    {
+        return 0;
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function setGlyphIndex($charCode, $index)
+    {
+        if ($charCode < 0 || $charCode > 255) {
+            throw new InvalidArgumentException(
+                sprintf('Char code (%s) is out of range (0-255).', $charCode)
+            );
+        }
+
+        parent::setGlyphIndex($charCode, $index);
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function write(LuxxPDF_Core_Writer_WriterInterface $writer)
+    {
+        // format
+        $writer->write(LuxxPDF_Core_BitConverter::formatToUInt16(0));
+
+        // length
+        $writer->write("\x01\x06"); // 262
+
+        // language
+        $writer->write(LuxxPDF_Core_BitConverter::formatToUInt16($this->_language));
+
+        // glyphIdArray[256]
+        for ($charCode = 0; $charCode < 256; $charCode++) {
+            if (isset($this->_mapping[$charCode])) {
+                // we have a mapping for this char code.
+                $writer->write(LuxxPDF_Core_BitConverter::formatToUInt8($this->_mapping[$charCode]));
+            } else {
+                // otherwise map to missing/empty glyf (which always is glyf 0).
+                $writer->write("\0");
+            }
+        }
+    }
+}

@@ -1,0 +1,23 @@
+# Laravel
+/vendor/
+node_modules/
+.env
+.env.*
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*
+
+# XAMPP / Windows
+.htaccess
+*.log
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

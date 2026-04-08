@@ -1,0 +1,474 @@
+/***** Custom CSS *****/
+
+.custom-checkbox{
+	margin-left : 10px;
+	width		:100%;
+}
+
+h3
+{
+	color:#1747aa;
+}
+
+.form-control
+{
+	width:300px;
+}
+
+.alert li
+{
+	font-weight:normal;
+}
+
+.btn-success
+{
+	background-color:#00a0e3;
+	border-color:#1b85b5;
+}
+
+.btn-success:hover {
+  background-color: #1b85b5;
+}
+
+.page-title
+{
+	font-size:25px;
+	margin-top:35px;
+	margin-bottom:0px;
+	padding-bottom: 5px;    
+	width:500px;
+	color:#1747aa;
+}
+
+.btnAddNew
+{		
+	z-index: 10;  
+	position: absolute;  
+	right: 15px;  
+	top: 32px;	
+	
+}
+
+.mandate
+{		
+	text-align: right;
+	color:red;
+	font-size:13px;
+	width:98%;
+	margin-top:5px;
+}
+
+.btnBack
+{		
+	z-index: 10;  
+	position: absolute;  
+	right: 15px;  
+	top: 30px;
+	width:70px;
+	
+}
+
+.div-hr
+{
+	border-bottom: 1px solid #eee;
+	width:100%;
+	margin-bottom:10px;
+	margin-top:15px;
+}
+
+.myTable
+{
+	margin-bottom:1px;
+	font-size:14px;
+}
+
+.authErr
+{
+	font-size:15px;
+	color:Red;
+	margin-top:10px;
+	margin-bottom:10px;
+	
+}
+
+div.help ol
+{
+	margin-bottom:150px;
+}
+
+div.help ol li
+{
+	font-weight:bold;
+	margin-top:20px;
+}
+
+div.help p
+{
+	margin-top:10px;
+}
+
+.authFieldset
+{
+	width: 1100px;
+    padding: 2px;
+    padding-top: 1px;
+    margin-top: 2px;
+    border: 0px solid #B6C9F0;
+}
+
+#invoiceNote
+{		
+	z-index: 10;  
+	position: absolute;  
+	right: 150px;  
+	top: 100px;	
+	
+}
+
+
+legend 
+{
+      /*text-align:center;*/
+      padding:10px;
+	  padding-bottom:1px;
+      margin-left:30px;
+      font-size:14px;
+      font-weight:bold;
+      color:#0095CB;
+      
+  }
+  
+fieldset {  
+  padding:20px;
+  padding-top:15px;  
+  border:1px solid #B6C9F0;  
+  margin-bottom:20px;
+  margin-top:1px;
+  margin-left:1px;
+}
+
+.tblTop table
+{
+	width:100%;
+	
+}
+
+.tblTop td
+{
+	border-bottom:1px solid #eee;
+	padding:0;
+}
+
+.back
+{
+	width:70px;
+	margin-top:20px;
+}
+
+.page-header2 {
+    padding-bottom: 5px;
+    margin: 35px 0 2px;
+    
+}
+
+
+.content td
+{
+	padding:5px;
+}
+
+
+.speech-bubble {
+	position: relative;
+	background: #EDF3FC;
+	border-radius: .4em;
+	min-height:100px;
+	padding:15px;	
+	margin-bottom:10px;
+}
+
+.speech-bubble:after {
+	content: '';
+	position: absolute;
+	right: 0;
+	top: 50%;
+	width: 0;
+	height: 0;
+	border: 20px solid transparent;
+	border-left-color: #EDF3FC;
+	border-right: 0;
+	border-bottom: 0;
+	margin-top: -10px;
+	margin-right: -20px;
+}
+
+
+.speech-bubble-left {
+	position: relative;
+	background: #EDF3FC;
+	border-radius: .4em;
+	min-height:100px;
+	padding:15px;	
+	margin-bottom:10px;
+}
+
+.speech-bubble-left:after {
+	content: '';
+	position: absolute;
+	right: 0;
+	top: 50%;
+	width: 0;
+	height: 0;
+	border: 20px solid transparent;
+	border-left-color: #EDF3FC;
+	border-right: 0;
+	border-top: 0;
+	margin-top: -10px;
+	margin-right: -20px;
+}
+
+
+
+.speech-bubble-right {
+	position: relative;
+	background: #b0ceea;
+	border-radius: .4em;	
+	min-height:100px;	
+	padding:15px;
+	margin-bottom:10px;	
+}
+
+.speech-bubble-right:after {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 50%;
+	width: 0;
+	height: 0;
+	border: 20px solid transparent;
+	border-right-color: #b0ceea;
+	border-left: 0;
+	border-bottom: 0;
+	margin-top: -10px;
+	margin-left: -20px;
+}
+
+.speech-bubble-right-up {
+	position: relative;
+	background: #EDF3FC;
+	border-radius: .4em;
+	min-height:100px;
+	padding:15px;
+	margin-bottom:10px;
+}
+
+.speech-bubble-right-up:after {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 50%;
+	width: 0;
+	height: 0;
+	border: 20px solid transparent;
+	border-right-color: #EDF3FC;
+	border-left: 0;
+	border-top: 0;
+	margin-top: -10px;
+	margin-left: -20px;
+}
+
+.speech-date
+{
+	font-size:12px;
+	position: absolute;
+	width:95%;
+    bottom: 0;
+	padding-bottom:10px;
+	font-weight:bold;
+	padding-top:5px;
+	margin-top:5px;
+}
+
+.speech-text
+{
+	margin-bottom:25px;
+	
+}
+
+.speech-date-right
+{
+	font-size:12px;
+	position: absolute;
+    bottom: 0;
+	padding-bottom:10px;
+	font-weight:bold;
+	width:500px;
+	text-align:right;
+}
+
+
+.form-select
+{
+	display: block;
+    width: 300px;
+    height: 34px;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    -webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s;
+    -o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+	
+	
+}
+
+
+
+/* Speech Bubble New */
+
+.speech-bubble-straight-right {
+	position: relative;
+	background: #EDF3FC;
+	border-radius: .4em;
+	min-height:100px;
+	padding:15px;	
+	margin-bottom:10px;
+}
+
+.speech-bubble-straight-right:after {
+	content: '';
+	position: absolute;
+	right: 0;
+	top: 50%;
+	width: 0;
+	height: 0;
+	border: 20px solid transparent;
+	border-left-color: #EDF3FC;
+	border-right: 0;
+	margin-top: -20px;
+	margin-right: -20px;
+}
+
+/* End Speech Bubble New */
+
+
+
+.totop {
+  position: fixed;
+  bottom: 50px;
+  right: 50px;
+  cursor: pointer;
+  display: none;
+  background: #a05b7e;
+  color: #fff;
+  border-radius: 25px;
+  height: 35px;
+  line-height: 35px;
+  padding: 0 15px;
+  font-size: 14px;
+}
+
+
+.panel-default>.panel-heading-custom
+{
+	color: #333;
+    background-color: #0000FF;
+    border-color: #ddd;
+	
+}
+
+.btn-login
+{
+	color: #fff;
+    background-color: #337ab7;
+    border-color: #2e6da4;
+}
+
+.frmRadio input[type=checkbox], input[type=radio]
+{
+	
+}
+
+#tblNews td 
+{
+	padding:5px;
+	padding-bottom:10px;
+}
+
+.survey
+{
+	width:60px;
+	height:auto;
+}
+
+.linkColor
+{
+	color:#333;
+}
+
+
+/*  Added For Fluid Form */
+
+    .float-label-control { position: relative; margin-bottom: 1.5em; }
+    .float-label-control ::-webkit-input-placeholder { color: transparent; }
+    .float-label-control :-moz-placeholder { color: transparent; }
+    .float-label-control ::-moz-placeholder { color: transparent; }
+    .float-label-control :-ms-input-placeholder { color: transparent; }
+    .float-label-control input:-webkit-autofill,
+    .float-label-control textarea:-webkit-autofill { background-color: transparent !important; -webkit-box-shadow: 0 0 0 1000px white inset !important; -moz-box-shadow: 0 0 0 1000px white inset !important; box-shadow: 0 0 0 1000px white inset !important; }
+    .float-label-control input, .float-label-control textarea, .float-label-control label { font-size: 1.3em; box-shadow: none; -webkit-box-shadow: none; }
+        .float-label-control input:focus,
+        .float-label-control textarea:focus { box-shadow: none; -webkit-box-shadow: none; border-bottom-width: 2px; padding-bottom: 0; }
+        .float-label-control textarea:focus { padding-bottom: 4px; }
+    .float-label-control input, .float-label-control textarea { display: block; width: 100%; padding: 0.1em 0em 1px 0em; border: none; border-radius: 0px; border-bottom: 1px solid #aaa; outline: none; margin: 0px; background: none; }
+    .float-label-control textarea { padding: 0.1em 0em 5px 0em; }
+    .float-label-control label { position: absolute; font-weight: normal; top: -1.0em; left: 0.08em; color: #aaaaaa; z-index: -1; font-size: 0.85em; -moz-animation: float-labels 300ms none ease-out; -webkit-animation: float-labels 300ms none ease-out; -o-animation: float-labels 300ms none ease-out; -ms-animation: float-labels 300ms none ease-out; -khtml-animation: float-labels 300ms none ease-out; animation: float-labels 300ms none ease-out; /* There is a bug sometimes pausing the animation. This avoids that.*/ animation-play-state: running !important; -webkit-animation-play-state: running !important; }
+    .float-label-control input.empty + label,
+    .float-label-control textarea.empty + label { top: 0.1em; font-size: 1.5em; animation: none; -webkit-animation: none; }
+    .float-label-control input:not(.empty) + label,
+    .float-label-control textarea:not(.empty) + label { z-index: 1; }
+    .float-label-control input:not(.empty):focus + label,
+    .float-label-control textarea:not(.empty):focus + label { color: #aaaaaa; }
+    .float-label-control.label-bottom label { -moz-animation: float-labels-bottom 300ms none ease-out; -webkit-animation: float-labels-bottom 300ms none ease-out; -o-animation: float-labels-bottom 300ms none ease-out; -ms-animation: float-labels-bottom 300ms none ease-out; -khtml-animation: float-labels-bottom 300ms none ease-out; animation: float-labels-bottom 300ms none ease-out; }
+    .float-label-control.label-bottom input:not(.empty) + label,
+    .float-label-control.label-bottom textarea:not(.empty) + label { top: 3em; }
+
+
+@keyframes float-labels {
+    0% { opacity: 1; color: #aaa; top: 0.1em; font-size: 1.5em; }
+    20% { font-size: 1.5em; opacity: 0; }
+    30% { top: 0.1em; }
+    50% { opacity: 0; font-size: 0.85em; }
+    100% { top: -1em; opacity: 1; }
+}
+
+@-webkit-keyframes float-labels {
+    0% { opacity: 1; color: #aaa; top: 0.1em; font-size: 1.5em; }
+    20% { font-size: 1.5em; opacity: 0; }
+    30% { top: 0.1em; }
+    50% { opacity: 0; font-size: 0.85em; }
+    100% { top: -1em; opacity: 1; }
+}
+
+@keyframes float-labels-bottom {
+    0% { opacity: 1; color: #aaa; top: 0.1em; font-size: 1.5em; }
+    20% { font-size: 1.5em; opacity: 0; }
+    30% { top: 0.1em; }
+    50% { opacity: 0; font-size: 0.85em; }
+    100% { top: 3em; opacity: 1; }
+}
+
+@-webkit-keyframes float-labels-bottom {
+    0% { opacity: 1; color: #aaa; top: 0.1em; font-size: 1.5em; }
+    20% { font-size: 1.5em; opacity: 0; }
+    30% { top: 0.1em; }
+    50% { opacity: 0; font-size: 0.85em; }
+    100% { top: 3em; opacity: 1; }
+}
